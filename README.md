@@ -54,9 +54,8 @@ pip install pyside6
 
 Требуется Python 3.10+ (проверено на 3.14) и PySide6.
 
-```bat
-python -m pip install -r requirements.txt
-run.bat
-```
+```bash
+pip install pyside6
+``
 
 `run.bat` запускает приложение без консоли, `run-debug.bat` — с консолью и паузой при ошибке.
