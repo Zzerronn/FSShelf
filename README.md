@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="assets/icon.png" alt="Logo" width="300" />
-</p>
+
 
 # FSShelf — File Sort Shelf
 
@@ -26,9 +24,6 @@ A desktop application for Windows that brings order to your Downloads folder by 
 
 Requires Python 3.10+ (tested on 3.14) and PySide6.
 
-```bash
-pip install pyside6
-```
 
 `run.bat` launches the application without a console window, while `run-debug.bat` includes a console window and pauses if an error occurs.
 
@@ -58,8 +53,5 @@ pip install pyside6
 
 Требуется Python 3.10+ (проверено на 3.14) и PySide6.
 
-```bash
-pip install pyside6
-```
 
 `run.bat` запускает приложение без консоли, `run-debug.bat` — с консолью и паузой при ошибке.
