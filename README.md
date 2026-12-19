@@ -13,6 +13,7 @@ A desktop application for Windows that brings order to your Downloads folder by 
 - **Filter-based deletion.** Remove files based on criteria such as age (older than N days), file type, minimum size, or incomplete downloads. A checklist with the total size is displayed before any items are deleted.
 - **Two deletion modes.** Choose between moving files to the Recycle Bin (recoverable) or permanent deletion (requires double confirmation).
 - **Undo sorting.** Every operation is logged; the "Undo last action" button allows you to return files to their original locations.
+- **Language switching.** You can switch the language from Russian to English.
 
 ## Safety
 
@@ -35,6 +36,7 @@ A desktop application for Windows that brings order to your Downloads folder by 
 - **Удаление по фильтрам.** Старше N дней, определённые типы файлов, минимальный размер, незавершённые загрузки. Перед удалением показывается список с галочками и общий объём.
 - **Два режима удаления.** Корзина (по умолчанию, файлы можно восстановить) или безвозвратное удаление с двойным подтверждением.
 - **Откат сортировки.** Каждая операция пишется в журнал, кнопка «Отменить последнюю» возвращает файлы на исходные места.
+- **Смена языка.** Можно менять язык с русского на английский.
 
 ## Безопасность
 
