@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/icon.png" alt="Logo" width="300" />
+</p>
+
 # FSShelf — File Sort Shelf
 
 A desktop application for Windows that brings order to your Downloads folder by organizing files into categories and removing outdated clutter.
