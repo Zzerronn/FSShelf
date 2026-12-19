@@ -60,6 +60,6 @@ pip install pyside6
 
 ```bash
 pip install pyside6
-``
+```
 
 `run.bat` запускает приложение без консоли, `run-debug.bat` — с консолью и паузой при ошибке.
