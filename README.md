@@ -22,9 +22,8 @@ A desktop application for Windows that brings order to your Downloads folder by 
 
 Requires Python 3.10+ (tested on 3.14) and PySide6.
 
-```bat
-python -m pip install -r requirements.txt
-run.bat
+```bash
+pip install pyside6
 ```
 
 `run.bat` launches the application without a console window, while `run-debug.bat` includes a console window and pauses if an error occurs.
