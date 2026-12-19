@@ -20,12 +20,6 @@ A desktop application for Windows that brings order to your Downloads folder by 
 - Hidden files, system files, files currently in use, and incomplete downloads are skipped, with details provided in an on-screen report.
 - Only files within the selected folder are affected; existing subfolders and symbolic links remain untouched. - Operation log: `%APPDATA%\FSShelf\history.jsonl`, settings: `%APPDATA%\FSShelf\settings.json`.
 
-## Running the application
-
-Requires Python 3.10+ (tested on 3.14) and PySide6.
-
-
-`run.bat` launches the application without a console window, while `run-debug.bat` includes a console window and pauses if an error occurs.
 
 
 # FSShelf — File Sort Shelf
@@ -49,9 +43,3 @@ Requires Python 3.10+ (tested on 3.14) and PySide6.
 - Удаляются только файлы внутри выбранной папки; папки и символические ссылки не трогаются.
 - Журнал операций: `%APPDATA%\FSShelf\history.jsonl`, настройки: `%APPDATA%\FSShelf\settings.json`.
 
-## Запуск
-
-Требуется Python 3.10+ (проверено на 3.14) и PySide6.
-
-
-`run.bat` запускает приложение без консоли, `run-debug.bat` — с консолью и паузой при ошибке.
